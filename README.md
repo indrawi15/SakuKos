@@ -93,6 +93,3 @@ Simpan file backup dengan aman: file tersebut dapat berisi informasi keuangan pr
 
 Pull request dan laporan masalah sangat dipersilakan. Untuk perubahan besar, buka issue terlebih dahulu agar cakupan perubahan dapat didiskusikan.
 
-## Lisensi
-
-Belum ada file lisensi di repository ini. Sampai lisensi ditambahkan, jangan menganggap source code boleh digunakan ulang atau didistribusikan dengan ketentuan lisensi open source tertentu.
