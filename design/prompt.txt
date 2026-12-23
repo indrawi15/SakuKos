@@ -1,0 +1,1 @@
+buat ini menggunakan rust native  You can hotlink images from the html

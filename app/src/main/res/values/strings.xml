@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">SakuKos</string>
+    <string name="nav_summary">Ringkasan</string>
+    <string name="nav_report">Laporan</string>
+    <string name="hero_title">Batas Aman Hari Ini</string>
+    <string name="status_safe">Aman</string>
+    <string name="status_warning">Waspada</string>
+    <string name="status_over">Melebihi</string>
+    <string name="income_label">Pemasukan</string>
+    <string name="expense_label">Pengeluaran</string>
+    <string name="category_budgets_title">Anggaran Kategori</string>
+    <string name="see_all">Lihat Semua</string>
+    <string name="recent_activity_title">Aktivitas Terbaru</string>
+    <string name="filter_all">Semua</string>
+    <string name="filter_out">Keluar</string>
+    <string name="filter_in">Masuk</string>
+    <string name="fab_record">Catat</string>
+    <string name="empty_transactions_title">Belum ada transaksi</string>
+    <string name="empty_transactions_subtitle">Tekan tombol + Catat untuk mulai mencatat pemasukan atau pengeluaranmu.</string>
+    <string name="report_export_title">Ekspor Laporan Bulanan</string>
+    <string name="report_export_pdf">Simpan PDF</string>
+    <string name="report_export_csv">Simpan CSV</string>
+    <string name="backup_section_title">Backup &amp; Pulihkan</string>
+    <string name="backup_save_drive">Backup ke Drive</string>
+    <string name="backup_save_local">Simpan File JSON</string>
+    <string name="backup_restore">Pulihkan Backup</string>
+    <string name="offline_badge">Tersimpan lokal di perangkat</string>
+</resources>
